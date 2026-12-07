@@ -1,0 +1,19 @@
+export const meta = {
+  title: "Sample protected case study",
+  summary: "Placeholder for NDA work. Only people with the password see the content.",
+  year: "2025",
+  role: "Senior product designer",
+  protected: true,
+};
+
+## Behind the password
+
+If you can read this, the password gate worked. Title, role and year stay visible on the card and page header; everything in this file below `meta` is only shown after the password is entered.
+
+<Reveal>
+
+## Keep in mind
+
+Images in `public/` are not protected: anyone with the exact image URL can open them. Use file names that are hard to guess for NDA screens, or leave the most sensitive screens out.
+
+</Reveal>

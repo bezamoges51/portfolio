@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* Dark mode follows the .dark class that next-themes puts on <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  DESIGN TOKENS
+  Placeholder values. Replace them with your Figma variables.
+  Components must only use the semantic names (bg-bg, text-fg, border-border…),
+  never raw hex values.
+*/
+:root {
+  --bg: #fafaf9;
+  --bg-subtle: #f0efed;
+  --fg: #1c1b1a;
+  --fg-muted: #5f5c58;
+  --border: #dcdad6;
+  --accent: #3b3bd6;
+  --accent-fg: #ffffff;
+}
+
+.dark {
+  --bg: #121212;
+  --bg-subtle: #1d1d1c;
+  --fg: #f1f0ee;
+  --fg-muted: #a6a39e;
+  --border: #33322f;
+  --accent: #8c8cff;
+  --accent-fg: #121212;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-subtle: var(--bg-subtle);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  color-scheme: light;
+}
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}

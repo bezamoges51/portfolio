@@ -1,0 +1,46 @@
+{
+  "Site": {
+    "name": "Your Name",
+    "role": "Product Designer",
+    "description": "Product designer portfolio: selected case studies and background."
+  },
+  "Nav": {
+    "work": "Work",
+    "about": "About",
+    "skipToContent": "Skip to content"
+  },
+  "Home": {
+    "heroLine1": "Your Name",
+    "heroLine2": "designs products people understand.",
+    "heroIntro": "Placeholder intro. One or two sentences on what you do, who for, and what you care about.",
+    "selectedWork": "Selected work"
+  },
+  "CaseStudy": {
+    "role": "Role",
+    "year": "Year",
+    "protected": "Password protected",
+    "back": "All work"
+  },
+  "Gate": {
+    "title": "This case study is password protected",
+    "body": "It contains work under NDA. Enter the password you were given to view it.",
+    "label": "Password",
+    "submit": "View case study",
+    "error": "That password didn't work. Try again.",
+    "notConfigured": "Protected case studies aren't set up yet."
+  },
+  "About": {
+    "title": "About",
+    "body": "Placeholder. Your background, how you work, and what you're looking for next."
+  },
+  "Footer": {
+    "contact": "Get in touch",
+    "email": "Email",
+    "linkedin": "LinkedIn"
+  },
+  "Theme": {
+    "toggle": "Switch color mode",
+    "light": "Light",
+    "dark": "Dark"
+  }
+}
