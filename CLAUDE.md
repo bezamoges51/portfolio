@@ -4,6 +4,16 @@ Product designer portfolio. Audience: recruiters and hiring managers at German a
 
 @AGENTS.md
 
+## Sessions and hand-over
+The owner is a product designer, not a developer. Explain technical things in plain language.
+
+Current project status (decisions, open items, last session):
+@docs/STATUS.md
+
+- **Start of a session:** run `git fetch`, then `git branch -a --no-merged main`. If any branches aren't merged yet, tell the owner which ones and ask whether to continue on one of them or start fresh from `main`. Their copy of `docs/STATUS.md` may be newer than the one above.
+- **Branches:** never commit to `main`; it deploys straight to the live site. Do each piece of work on its own branch. The owner checks the Vercel preview and decides when to merge.
+- **End of a session:** when the owner says "wrap up" (or types `/wrap-up`), rewrite `docs/STATUS.md` and commit it with the session's work. Follow `.claude/skills/wrap-up/SKILL.md`.
+
 ## Stack
 Next.js 16 (App Router, Cache Components on), TypeScript, Tailwind CSS v4, MDX (@next/mdx), Motion (`motion/react`), next-themes, next-intl. Deployed on Vercel from `main`.
 
